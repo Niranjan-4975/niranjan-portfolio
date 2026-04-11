@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Niranjan Dungahu | Software Engineer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body { background-color: #0f172a; color: #f8fafc; scroll-behavior: smooth; }
+        .accent-text { color: #38bdf8; }
+        .card { background: #1e293b; border: 1px solid #334155; transition: 0.3s; }
+        .card:hover { transform: translateY(-5px); border-color: #38bdf8; }
+    </style>
+</head>
+<body class="font-sans">
+
+    <nav class="fixed w-full z-50 bg-slate-900/80 backdrop-blur-md border-b border-slate-800 p-4">
+        <div class="max-w-5xl mx-auto flex justify-between items-center">
+            <span class="text-xl font-bold tracking-tighter">NIRANJAN<span class="accent-text">.D</span></span>
+            <div class="space-x-6 text-sm font-medium">
+                <a href="#about" class="hover:text-sky-400 transition">About</a>
+                <a href="#experience" class="hover:text-sky-400 transition">Experience</a>
+                <a href="#projects" class="hover:text-sky-400 transition">Projects</a>
+                <a href="https://www.linkedin.com/in/niranjan-dungahu-943a5123a" target="_blank" class="bg-sky-600 px-4 py-2 rounded-full hover:bg-sky-500 transition">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <section class="h-screen flex flex-col justify-center items-center text-center px-4">
+        <h1 class="text-5xl md:text-7xl font-extrabold mb-4">Niranjan Dungahu</h1>
+        <p class="text-xl md:text-2xl text-slate-400 mb-8 max-w-2xl">
+            Software Engineer at <span class="accent-text">HCLTech</span>. 
+            Building high-performance backend systems with Java Spring Boot & AWS.
+        </p>
+        <div class="flex gap-4">
+            <a href="https://github.com/Niranjan-4975" target="_blank" class="text-3xl hover:text-sky-400 transition"><i class="fab fa-github"></i></a>
+            <a href="https://www.linkedin.com/in/niranjan-dungahu-943a5123a" target="_blank" class="text-3xl hover:text-sky-400 transition"><i class="fab fa-linkedin"></i></a>
+        </div>
+    </section>
+
+    <section id="experience" class="py-20 px-6 max-w-5xl mx-auto">
+        <h2 class="text-3xl font-bold mb-12 flex items-center"><span class="accent-text mr-4">01.</span> Experience</h2>
+        <div class="space-y-12">
+            <div class="relative pl-8 border-l-2 border-slate-700">
+                <div class="absolute -left-[9px] top-0 w-4 h-4 rounded-full bg-sky-500"></div>
+                <h3 class="text-xl font-bold text-sky-400">Backend Developer & QA Engineer @ HCLTech</h3>
+                <p class="text-sm text-slate-500 mb-4">Sep 2024 — Present | Noida, India</p>
+                <ul class="text-slate-400 space-y-2 list-disc ml-4">
+                    <li>Architected Java Spring Boot solutions, increasing system reliability by 30%.</li>
+                    <li>Automated test scripts with Java Selenium, amplifying efficiency by 40%.</li>
+                    <li>Elevated product quality by 25% through API and security testing.</li>
+                </ul>
+            </div>
+            </div>
+    </section>
+
+    <section id="projects" class="py-20 px-6 max-w-5xl mx-auto">
+        <h2 class="text-3xl font-bold mb-12 flex items-center"><span class="accent-text mr-4">02.</span> Selected Projects</h2>
+        <div class="grid md:grid-cols-2 gap-6">
+            <div class="card p-8 rounded-xl">
+                <h3 class="text-xl font-bold mb-2">Grocery Store App</h3>
+                <p class="text-slate-400 text-sm mb-4">Full-stack Java Spring Boot & Vue.js application with PostgreSQL. Achieved 40% increase in user engagement.</p>
+                <div class="flex gap-3 text-xs font-mono text-sky-400">
+                    <span>Spring Boot</span> <span>PostgreSQL</span> <span>Vue.js</span>
+                </div>
+            </div>
+            <div class="card p-8 rounded-xl">
+                <h3 class="text-xl font-bold mb-2">AWS Cloud Optimization</h3>
+                <p class="text-slate-400 text-sm mb-4">Administered cloud-native solutions using AWS, reducing deployment overhead by 15%.</p>
+                <div class="flex gap-3 text-xs font-mono text-sky-400">
+                    <span>AWS</span> <span>Docker</span> <span>CI/CD</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center border-t border-slate-800">
+        <p class="text-slate-500 text-sm">Built by Niranjan Dungahu &copy; 2026</p>
+    </footer>
+
+</body>
+</html>
