@@ -1,88 +1,317 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Niranjan Dungahu | Software Engineer</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <style>
-        body { background-color: #0b0f1a; color: #e2e8f0; scroll-behavior: smooth; }
-        .hero-gradient { background: radial-gradient(circle at center, #1e293b 0%, #0b0f1a 100%); }
-        .accent { color: #38bdf8; }
-        .card { background: #161e2d; border: 1px solid #1e293b; transition: 0.3s hover; }
-        .card:hover { border-color: #38bdf8; transform: translateY(-5px); }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Niranjan Dungahu | Java &amp; Spring Boot Developer | SDET</title>
+  <meta name="description" content="Niranjan Dungahu: Software Engineer with 3+ years at HCL. Java and Spring Boot developer with a strong test-automation background (Selenium, TestNG). Projects, skills and an AI assistant that answers questions about my work.">
+  <link rel="canonical" href="https://niranjan-4975.github.io/niranjanportfolio/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="theme-color" content="#1f4e79">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Niranjan Dungahu | Java &amp; Spring Boot Developer | SDET">
+  <meta property="og:description" content="Software Engineer, 3+ years at HCL. Java, Spring Boot, Selenium, TestNG. Projects, skills and an AI assistant.">
+  <meta property="og:url" content="https://niranjan-4975.github.io/niranjanportfolio/">
+  <meta property="og:image" content="https://niranjan-4975.github.io/niranjanportfolio/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Niranjan Dungahu",
+    "jobTitle": "Software Engineer",
+    "url": "https://niranjan-4975.github.io/niranjanportfolio/",
+    "sameAs": [
+      "https://www.linkedin.com/in/niranjandungahu-943a5123a",
+      "https://github.com/Niranjan-4975"
+    ]
+  }
+  </script>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-    <nav class="fixed w-full z-50 bg-slate-950/90 backdrop-blur-sm p-4 border-b border-slate-800">
-        <div class="max-w-6xl mx-auto flex justify-between items-center">
-            <h1 class="font-bold text-xl tracking-widest">NIRANJAN<span class="accent">.D</span></h1>
-            <div class="hidden md:flex gap-8 text-sm uppercase tracking-widest">
-                <a href="#about" class="hover:text-sky-400">About</a>
-                <a href="#experience" class="hover:text-sky-400">Experience</a>
-                <a href="#projects" class="hover:text-sky-400">Projects</a>
-            </div>
-        </div>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="#top" aria-label="Back to top">ND</a>
+      <ul class="nav-links">
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#ask">Ask AI</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a class="btn btn-small" href="assets/Niranjan_Dungahu_CV.pdf" download>Download CV</a>
     </nav>
+  </header>
 
-    <section class="h-screen flex flex-col justify-center items-center hero-gradient text-center px-6">
-        <p class="accent font-mono mb-4">Hello, World!</p>
-        <h2 class="text-6xl md:text-8xl font-black mb-6">I'm Niranjan.</h2>
-        <h3 class="text-2xl md:text-3xl text-slate-400 max-w-2xl">
-            Software Engineer at <span class="text-white">HCLTech</span>. Specialized in 
-            <span class="accent">Java Spring Boot</span> & <span class="accent">AWS</span>.
-        </h3>
-        <div class="mt-10 flex gap-6">
-            <a href="https://www.linkedin.com/in/niranjan-dungahu-943a5123a" target="_blank" class="text-3xl hover:text-sky-400"><i class="fab fa-linkedin"></i></a>
-            <a href="https://github.com/Niranjan-4975" target="_blank" class="text-3xl hover:text-sky-400"><i class="fab fa-github"></i></a>
-        </div>
+  <main id="main">
+    <!-- HERO -->
+    <section id="top" class="hero container" aria-labelledby="name">
+      <p class="eyebrow">Software Engineer · HCLSoftware · Pune, India</p>
+      <h1 id="name">Niranjan Dungahu</h1>
+      <p class="lead">Java and Spring Boot developer with a strong test-automation background.</p>
+      <p class="sub">3+ years at HCL. I build REST backends, run them on a Kubernetes server of my own, and bring a tester's care for quality to everything I ship.</p>
+
+      <!-- To hide the availability badge, delete the next line. -->
+      <p class="badge"><span class="dot" aria-hidden="true"></span>Open to opportunities</p>
+
+      <div class="actions">
+        <a class="btn" href="assets/Niranjan_Dungahu_CV.pdf" download>Download CV</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/niranjandungahu-943a5123a" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="btn btn-ghost" href="https://github.com/Niranjan-4975" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="btn btn-ghost" href="#contact" data-email>Email</a>
+      </div>
+
+      <ul class="stats" aria-label="At a glance">
+        <li><strong>3+ years</strong><span>at HCL (HCLTech, HCLSoftware)</span></li>
+        <li><strong>Java · Spring Boot</strong><span>backend development</span></li>
+        <li><strong>Selenium · TestNG</strong><span>test automation</span></li>
+        <li><strong>Self-hosted</strong><span>on Kubernetes (k3s)</span></li>
+      </ul>
     </section>
 
-    <section id="experience" class="py-24 max-w-4xl mx-auto px-6">
-        <h2 class="text-3xl font-bold mb-12 flex items-center"><span class="accent mr-4 italic">01.</span> Professional Experience</h2>
-        
-        <div class="space-y-12">
-            <div class="border-l-2 border-slate-800 pl-8 relative">
-                <div class="absolute w-3 h-3 bg-sky-500 rounded-full -left-[7.5px] top-2"></div>
-                <h4 class="text-xl font-bold">Backend Developer & QA Engineer <span class="accent">@ HCLTech</span></h4>
-                <p class="text-slate-500 text-sm mb-4">Sept 2024 — Present</p>
-                <ul class="space-y-3 text-slate-400">
-                    <li>Developed Java Spring Boot microservices, enhancing system reliability by <b class="text-white">30%</b>.</li>
-                    <li>Automated test suites using Selenium/Java, boosting QA efficiency by <b class="text-white">40%</b>.</li>
-                    <li>Managed AWS cloud-native deployments, reducing operational overhead by 15%.</li>
-                </ul>
-            </div>
+    <!-- PROJECTS -->
+    <section id="projects" class="container section" aria-labelledby="projects-h">
+      <h2 id="projects-h">Projects</h2>
+      <p class="section-intro">Personal and volunteer projects, built end to end.</p>
 
-            <div class="border-l-2 border-slate-800 pl-8 relative opacity-80">
-                <div class="absolute w-3 h-3 bg-slate-700 rounded-full -left-[7.5px] top-2"></div>
-                <h4 class="text-xl font-bold">Gen AI Trainee & Mentor <span class="accent">@ HCLTech</span></h4>
-                <p class="text-slate-500 text-sm mb-4">Dec 2023 — July 2024</p>
-                <p class="text-slate-400">Led training for 150+ participants on Python automation and Prompt Engineering for Generative AI workflows.</p>
-            </div>
+      <article class="card card-feature">
+        <div class="card-head">
+          <h3>Grocery Store: full-stack e-commerce application</h3>
+          <p class="meta">Personal project · Apr 2026 – Dec 2026</p>
         </div>
+        <ul class="tags" aria-label="Technologies">
+          <li>Java 17</li><li>Spring Boot</li><li>Spring Security (JWT)</li><li>PostgreSQL</li>
+          <li>Vue 3</li><li>TypeScript</li><li>Docker</li><li>Kubernetes (k3s)</li>
+        </ul>
+        <ul class="points">
+          <li>Spring Boot REST API with JWT authentication, role-based access for customers and admins, PostgreSQL through Spring Data JPA and Flyway migrations, image uploads, PDF report export and real-time stock updates over WebSocket.</li>
+          <li>Vue 3, Vuetify and TypeScript frontend: product search (including voice search), wishlist, cart, checkout, order history, English/Hindi/Marathi, and an admin console for products, categories, users, orders and reports.</li>
+          <li>Deployed first on Render and GitHub Pages, then moved to my own home server running Docker and k3s.</li>
+        </ul>
+
+        <figure class="diagram">
+          <svg viewBox="0 0 800 160" role="img" aria-labelledby="arch-title arch-desc">
+            <title id="arch-title">Grocery Store architecture</title>
+            <desc id="arch-desc">A browser connects over HTTPS to a Vue 3 frontend, which calls a Spring Boot REST API, which uses a PostgreSQL database. The frontend and API are deployed on a home server running Linux, Docker and k3s.</desc>
+            <defs>
+              <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                <path d="M 0 0 L 10 5 L 0 10 z" class="arrow-head"/>
+              </marker>
+            </defs>
+            <g class="box"><rect x="8" y="22" width="150" height="56" rx="10"/><text x="83" y="55" text-anchor="middle">Browser</text></g>
+            <g class="box"><rect x="213" y="22" width="170" height="56" rx="10"/><text x="298" y="55" text-anchor="middle">Vue 3 frontend</text></g>
+            <g class="box"><rect x="428" y="22" width="170" height="56" rx="10"/><text x="513" y="55" text-anchor="middle">Spring Boot API</text></g>
+            <g class="box"><rect x="643" y="22" width="150" height="56" rx="10"/><text x="718" y="55" text-anchor="middle">PostgreSQL</text></g>
+            <path class="line" d="M158 50 H211" marker-end="url(#arrow)"/>
+            <path class="line" d="M383 50 H426" marker-end="url(#arrow)"/>
+            <path class="line" d="M598 50 H641" marker-end="url(#arrow)"/>
+            <text class="small" x="185" y="14" text-anchor="middle">HTTPS</text>
+            <text class="small" x="405" y="14" text-anchor="middle">REST + JWT</text>
+            <text class="small" x="620" y="14" text-anchor="middle">JPA</text>
+            <path class="bracket" d="M213 96 V106 H598 V96"/>
+            <text class="small" x="405" y="128" text-anchor="middle">Deployed on my home server: Linux · Docker · k3s</text>
+            <text class="small" x="405" y="148" text-anchor="middle">Secure remote access with Tailscale</text>
+          </svg>
+        </figure>
+
+        <div class="shots" id="shots" aria-label="Screenshots">
+          <!-- Add your screenshots to assets/screens/. They appear here automatically; missing files are skipped. -->
+          <img src="assets/screens/01-home.png" alt="Grocery Store home page" loading="lazy">
+          <img src="assets/screens/02-product.png" alt="Product detail page" loading="lazy">
+          <img src="assets/screens/03-cart.png" alt="Shopping cart" loading="lazy">
+          <img src="assets/screens/04-checkout.png" alt="Checkout page" loading="lazy">
+          <img src="assets/screens/05-admin.png" alt="Admin dashboard" loading="lazy">
+          <img src="assets/screens/06-mobile.png" alt="Mobile view" loading="lazy">
+        </div>
+
+        <div class="links">
+          <a class="btn btn-small" id="live-link" href="https://hp-headless.tail53b0ae.ts.net" target="_blank" rel="noopener noreferrer">Live demo</a>
+          <span class="status" id="live-status" role="status">Checking demo server…</span>
+          <a class="text-link" href="https://github.com/Niranjan-4975/grocery-store-frontend" target="_blank" rel="noopener noreferrer">Frontend code</a>
+          <a class="text-link" href="https://github.com/Niranjan-4975/grocery-store-backend" target="_blank" rel="noopener noreferrer">Backend code</a>
+        </div>
+        <p class="note">The demo runs on my own home server, so it can be offline during power or network cuts. Register as a customer to explore.</p>
+      </article>
+
+      <div class="grid-3">
+        <article class="card">
+          <h3>Self-hosted home server</h3>
+          <p class="meta">Personal project · Oct 2026</p>
+          <ul class="tags"><li>Linux</li><li>Docker</li><li>k3s</li><li>Tailscale</li></ul>
+          <ul class="points">
+            <li>Turned an old laptop with a failed display into a headless Linux server, administered remotely only.</li>
+            <li>Tailscale gives access only to authorised devices. Docker and k3s run the Grocery Store app over HTTPS.</li>
+            <li>A Telegram bot checks every 15 minutes that the server is up.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>School Bank</h3>
+          <p class="meta">Volunteer project · Jul – Sep 2024</p>
+          <ul class="tags"><li>JavaFX</li><li>SQLite</li></ul>
+          <ul class="points">
+            <li>Desktop app that replaced a paper record of students' daily pocket-money deposits at a village school.</li>
+            <li>Packaged as a Windows .exe installer with an embedded database. Installed on classroom computers for student use.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Electricity Billing Management</h3>
+          <p class="meta">Training capstone, team of 5 · Aug – Sep 2022</p>
+          <ul class="tags"><li>Spring Boot</li><li>Angular.js</li><li>Oracle</li></ul>
+          <ul class="points">
+            <li>Full-stack CRUD application with REST APIs and an Angular.js UI.</li>
+            <li>I worked on both backend and frontend.</li>
+          </ul>
+        </article>
+      </div>
     </section>
 
-    <section id="projects" class="py-24 max-w-5xl mx-auto px-6">
-        <h2 class="text-3xl font-bold mb-12 flex items-center"><span class="accent mr-4 italic">02.</span> Projects</h2>
-        <div class="grid md:grid-cols-2 gap-6">
-            <div class="card p-8 rounded-lg">
-                <h4 class="text-xl font-bold mb-2">Grocery Store App</h4>
-                <p class="text-slate-400 mb-4">Full-stack platform built with Spring Boot and Vue.js. Optimized database queries for a 40% engagement boost.</p>
-                <div class="text-xs font-mono accent uppercase tracking-widest">Spring Boot • Vue.js • PostgreSQL</div>
-            </div>
-            <div class="card p-8 rounded-lg">
-                <h4 class="text-xl font-bold mb-2">School Bank App</h4>
-                <p class="text-slate-400 mb-4">Desktop application using JavaFX for financial literacy tracking. Deployed for 1,000+ student users.</p>
-                <div class="text-xs font-mono accent uppercase tracking-widest">JavaFX • MySQL • Desktop</div>
-            </div>
+    <!-- SKILLS -->
+    <section id="skills" class="container section" aria-labelledby="skills-h">
+      <h2 id="skills-h">Skills</h2>
+      <p class="section-intro">Grouped by how I have used them: at work, in projects, or in training.</p>
+      <div class="grid-2">
+        <div class="skill-group">
+          <h3>Backend and databases</h3>
+          <ul class="tags"><li>Java</li><li>Spring Boot</li><li>Spring Data JPA (Hibernate)</li><li>Spring Security (JWT)</li><li>REST APIs</li><li>PostgreSQL</li><li>SQLite</li><li>SQL</li></ul>
         </div>
+        <div class="skill-group">
+          <h3>Testing and QA</h3>
+          <ul class="tags"><li>Selenium</li><li>TestNG</li><li>Manual testing</li><li>API testing</li><li>Accessibility testing (axe-core, Pa11y)</li><li>Healenium</li><li>Postman</li><li>Bruno</li><li>Hopscotch</li><li>Burp Suite</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Frontend and desktop</h3>
+          <ul class="tags"><li>Vue.js</li><li>Vuetify</li><li>TypeScript</li><li>JavaFX</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>DevOps and cloud</h3>
+          <ul class="tags"><li>Linux</li><li>Docker</li><li>Kubernetes (k3s)</li><li>Tailscale</li><li>Render</li><li>GitHub Pages</li><li>AWS (limited hands-on)</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Tools and domain</h3>
+          <ul class="tags"><li>Git</li><li>IntelliJ IDEA</li><li>Eclipse</li><li>VS Code</li><li>DBeaver</li><li>Offset Explorer</li><li>GitHub Copilot</li><li>Claude Code</li><li>ITSM</li><li>CMDB</li></ul>
+        </div>
+        <div class="skill-group">
+          <h3>Training level</h3>
+          <ul class="tags tags-quiet"><li>Python</li><li>Prompt engineering</li><li>Generative AI</li><li>Angular.js</li><li>Oracle Database</li><li>JSP · JDBC</li><li>IBM Mainframe: COBOL, JCL, CICS, DB2, VSAM</li></ul>
+        </div>
+      </div>
     </section>
 
-    <footer class="py-10 text-center text-slate-600 text-sm border-t border-slate-900">
-        Built by Niranjan Dungahu • 2026
-    </footer>
+    <!-- EXPERIENCE -->
+    <section id="experience" class="container section" aria-labelledby="exp-h">
+      <h2 id="exp-h">Experience</h2>
+      <ol class="timeline">
+        <li>
+          <p class="when">Sep 2024 – Present</p>
+          <h3>Software Engineer I · HCLSoftware</h3>
+          <p class="meta">Manual &amp; automation testing (SDET) · Noida</p>
+          <ul class="points">
+            <li>Test the CMDB, Reconciliation and D2C modules of an enterprise ITSM platform: manual functional, API, security and performance testing.</li>
+            <li>End-to-end testing of key features, including Discovery integration with CMDB and a patch management workbench, delivered to a client with positive feedback.</li>
+            <li>Wrote 20+ Selenium (Java) and TestNG scripts for the CMDB module and fixed broken existing scripts.</li>
+            <li>Integrated Healenium (self-healing test automation) and deployed its microservice on AWS with the DevOps team. With the script fixes, full CMDB suite run time went from about 12 hours to about 10 hours.</li>
+            <li>Evaluated Pa11y and integrated axe-core as an accessibility testing proof of concept; reported defects with suggested fixes.</li>
+          </ul>
+        </li>
+        <li>
+          <p class="when">Nov 2023 – Jul 2024</p>
+          <h3>Software Engineer · HCLTech</h3>
+          <p class="meta">GenAI, Python &amp; prompt engineering training · Hyderabad</p>
+          <p>Reassigned to a GenAI project and completed company training in Python, prompt engineering and Generative AI.</p>
+        </li>
+        <li>
+          <p class="when">Mar 2023 – Oct 2023</p>
+          <h3>Software Engineer · HCLTech</h3>
+          <p class="meta">Java Spring Boot backend development · Hyderabad</p>
+          <p>Developed backend services with Java Spring Boot for a supply chain application as part of a project team.</p>
+        </li>
+        <li>
+          <p class="when">Sep 2022 – Feb 2023</p>
+          <h3>Mainframe Developer Trainee · HCLTech</h3>
+          <p class="meta">Hyderabad</p>
+          <p>IBM Mainframe training (z/OS, TSO/ISPF, COBOL, JCL, DB2, VSAM, CICS) and a team project with basic CICS screens and COBOL programs.</p>
+        </li>
+        <li>
+          <p class="when">Feb 2022 – Sep 2022</p>
+          <h3>Techbee Trainee · HCLTech</h3>
+          <p>Company training in a foundation track and a Full Stack Java track, plus communication skills.</p>
+        </li>
+      </ol>
+    </section>
 
+    <!-- AI ASSISTANT -->
+    <section id="ask" class="container section" aria-labelledby="ask-h">
+      <h2 id="ask-h">Ask my AI assistant</h2>
+      <p class="section-intro">Ask about my projects, skills or experience. It answers only from my CV and project details.</p>
+
+      <div class="chat">
+        <div class="chat-log" id="chat-log" role="log" aria-live="polite" aria-label="Conversation with the assistant">
+          <div class="msg msg-bot">Hi! I'm an AI assistant for Niranjan's portfolio. Tap a question below or type your own.</div>
+        </div>
+        <div class="chips" id="chips">
+          <button type="button" class="chip" data-faq="built">What has Niranjan built?</button>
+          <button type="button" class="chip" data-faq="work">What does he do at work?</button>
+          <button type="button" class="chip" data-faq="backend">What backend experience does he have?</button>
+          <button type="button" class="chip" data-faq="aws">Is he AWS certified?</button>
+          <button type="button" class="chip" data-faq="roles">What roles is he looking for?</button>
+        </div>
+        <form class="chat-form" id="chat-form" autocomplete="off">
+          <label class="sr-only" for="chat-input">Your question</label>
+          <input id="chat-input" name="q" type="text" maxlength="300" placeholder="Ask a question…" required>
+          <button class="btn" type="submit" id="chat-send">Send</button>
+        </form>
+        <p class="disclaimer">AI-generated answers may be imperfect and are based only on Niranjan's CV and project details; the CV is the official record. Your question is sent to an AI provider to generate a reply, so please don't share personal or sensitive information.</p>
+        <noscript><p class="disclaimer">The assistant needs JavaScript. See the sections above, or download the CV.</p></noscript>
+      </div>
+    </section>
+
+    <!-- EDUCATION AND CERTIFICATIONS -->
+    <section id="education" class="container section" aria-labelledby="edu-h">
+      <div class="grid-2">
+        <div>
+          <h2 id="edu-h">Education</h2>
+          <ul class="plain">
+            <li><strong>Bachelor of Computer Applications (BCA), Computer Science</strong><br><span class="meta">Amity University, Noida · 2023 – 2026 (completed)</span></li>
+            <li><strong>Higher Secondary Certificate (HSC), Science</strong><br><span class="meta">Vijayamala Junior College of Science, Shirur, Pune · Maharashtra State Board · 2020 – 2021</span></li>
+            <li><strong>Secondary School Certificate (SSC)</strong><br><span class="meta">New English School, Shirur, Pune · Maharashtra State Board · 2018 – 2019</span></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Certifications</h2>
+          <ul class="plain">
+            <li><strong>AWS Partner: Technical Accredited Training Badge</strong> <span class="pill pill-ok">Active</span><br><span class="meta">Apr 2023 · no expiry</span></li>
+            <li><strong>AWS Certified Cloud Practitioner</strong> <span class="pill">Expired</span><br><span class="meta">Sep 2023 · expired Sep 2026</span></li>
+            <li><strong>AWS Certified Developer – Associate</strong> <span class="pill">Expired</span><br><span class="meta">Sep 2023 · expired Sep 2026</span></li>
+            <li><strong>Google Cloud Digital Leader</strong> <span class="pill">Expired</span></li>
+          </ul>
+          <p class="note">Currently preparing for new certifications.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="container section contact" aria-labelledby="contact-h">
+      <h2 id="contact-h">Let's talk</h2>
+      <p class="section-intro">I'm looking for Java and Spring Boot backend roles, and SDET roles where my automation experience fits. Email or LinkedIn is the quickest way to reach me.</p>
+      <div class="actions">
+        <a class="btn" href="#contact" data-email>Email me</a>
+        <a class="btn btn-ghost" href="https://www.linkedin.com/in/niranjandungahu-943a5123a" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a class="btn btn-ghost" href="https://github.com/Niranjan-4975" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a class="btn btn-ghost" href="assets/Niranjan_Dungahu_CV.pdf" download>Download CV</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">© <span id="year">2026</span> Niranjan Dungahu</div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
